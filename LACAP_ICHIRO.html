@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>León Gallery</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Jacques+Francois&family=Manrope:wght@200..800&display=swap" rel="stylesheet">
+    <style>
+        
+        body {
+            background-color: #FDEFEA;
+            font-family: "Jacques Francois", serif;
+            margin: 0;
+            color: #674132;
+        }
+
+        img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        
+        nav {
+            background-color: #FDEFEA;
+            display: flex;
+            flex-direction: column; 
+            align-items: center;
+            padding: 20px;
+            text-align: center;
+        }
+        
+        .navbar{
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            display: flex;
+        }
+
+        html{
+            scroll-behavior: smooth;
+            scroll-padding-top: 90px;
+        }
+
+        .logo h1 {
+            margin: 0;
+            font-size: 24px;
+            color:#000;
+        }
+
+        .logo h6 {
+            margin: 0;
+            font-size: 9px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            color:#000;
+        }
+
+        .rightnav {
+            margin-top: 15px;
+        }
+
+        .rightnav a {
+            text-decoration: none;
+            color: #674132;
+            margin: 0 10px;
+            font-size: 16px;
+        }
+
+       
+        header {
+            height: 90vh;
+            background-image: url('Reference Image 1.png');
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            position: relative;
+        }
+
+       
+        .title-overlay {
+            width: 100%;
+            height: 100%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        header h1 {
+            font-size: 2.5rem; 
+            letter-spacing: 5px;
+            text-align: center;
+            margin: 0;
+            padding: 0 20px;
+        }
+
+        
+        .about-container {
+            display: flex;
+            flex-direction: column;
+            padding: 20px;
+        }
+
+        .content-grid-column {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            margin-bottom: 30px;
+            gap: 2px;
+        }
+
+        .about-text h2 {
+            font-size: 40px;
+            margin-top: 0;
+        }
+
+        .about-text p {
+            line-height: 1.6;
+            text-align: justify;
+        }
+
+       
+        .video-container {
+            background: #000;
+            text-align: center;
+        }
+
+        video {
+            max-width: 100%;
+            height: auto;
+        }
+
+        @media screen and (min-width: 768px) {
+            nav {
+                flex-direction: row;
+                justify-content: space-between;
+                padding: 20px 50px;
+            }
+
+            .rightnav {
+                margin-top: 0;
+            }
+
+            header h1 {
+                font-size: 5rem;
+                letter-spacing: 15px;
+            }
+
+            .content-grid-column {
+                grid-template-columns: repeat(3, 1fr); 
+            }
+        }
+
+        
+        @media screen and (min-width: 1024px) {
+            .about-container {
+                display: grid;
+                grid-template-columns: 4.5fr 5.5fr; 
+                gap: 50px;
+                padding: 80px 10%;
+                align-items: start;
+            }
+
+            .about-text h2 {
+                font-size: 60px;
+                text-align: left;
+            }
+            
+            .about-text h3 {
+                text-align: left;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <main>
+        <nav class="navbar">
+            <div class="logo">
+                <h1>León Gallery</h1>
+                <h6>FINE ART & ANTIQUES</h6>
+            </div>
+            <div class="rightnav">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#video">Video</a>
+            </div>
+        </nav>
+
+        <header>
+            <div class="title-overlay" id="home" >
+                <h1>Women with Baskets</h1>
+            </div>
+        </header>
+
+        <section class="about-container" id="about">
+            <div class="content-grid-column">
+                <img src="4.jpg" alt="Part 4">
+                <img src="3.jpg" alt="Part 3">
+                <img src="1.jpg" alt="Part 1">
+                <img src="6.jpg" alt="Part 6">
+                <img src="2.jpg" alt="Part 2">
+                <img src="5.jpg" alt="Part 5">
+            </div>
+
+            <div class="about-text">
+                <h2>About</h2>
+                <h3>By Anita Magsaysay-Ho (1914-2012)</h3>
+                <p>Anita Magsaysay-Ho was a pioneering Filipino painter instrumental in Philippine Modernism and notably the only female among the "Thirteen Moderns." She shifted from traditional realism to expressive modern styles, focusing on Filipino women in daily activities and showcasing their strength and dignity. Mentored by Fernando Amorsolo, her work evolved towards Social Realism and Post-Cubism, characterized by bold brushstrokes and a sculptural approach. Significant pieces include "The Cooks" (1952), "Two Women," "Mending the Nets," and "In the Marketplace," the latter achieving record auction prices. Magsaysay-Ho emphasized her personal connection to her subjects, recognizing their hard work and dignity.</p>
+            </div>
+        </section>
+
+        <section class="video-container" id="video">
+            <video controls>
+                <source src="Anita.mp4" type="video/mp4">
+            </video>
+        </section>
+    </main>
+
+</body>
+</html>
